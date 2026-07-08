@@ -1,5 +1,7 @@
-<img width="573" height="339" alt="Screenshot 2026-07-07 at 11 05 31 PM" src="https://github.com/user-attachments/assets/28d8ca56-33a4-4b41-9173-65c82a0a3e93" />
 # Mixtape Bug Fix Report
+# Commit history:
+<img width="573" height="339" alt="Screenshot 2026-07-07 at 11 05 31 PM" src="https://github.com/user-attachments/assets/28d8ca56-33a4-4b41-9173-65c82a0a3e93" />
+# git log --oneline result
 <img width="801" height="95" alt="Screenshot 2026-07-07 at 11 14 57 PM" src="https://github.com/user-attachments/assets/44e774b3-b6c7-458f-8690-f4c80cf4cb04" />
 
 # AI Usage
