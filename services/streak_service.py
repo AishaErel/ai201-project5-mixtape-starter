@@ -70,13 +70,13 @@ def update_listening_streak(user: User, now: datetime) -> None:
     if days_since_last == 0:
         # Already updated today — no change needed
         return
-    elif days_since_last == 1 and today.weekday() != 6:
+    # the problem was in here, it was increasing the streak if the last listen was yesterday and today is not Sunday
+    if days_since_last == 0:
+        return
+    elif days_since_last == 1:
         user.listening_streak += 1
     else:
         user.listening_streak = 1
-
-    user.last_listened_at = now
-
 
 def get_streak(user_id: str) -> int:
     """
