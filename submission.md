@@ -1,5 +1,17 @@
 <img width="573" height="339" alt="Screenshot 2026-07-07 at 11 05 31 PM" src="https://github.com/user-attachments/assets/28d8ca56-33a4-4b41-9173-65c82a0a3e93" />
 # Mixtape Bug Fix Report
+<img width="801" height="95" alt="Screenshot 2026-07-07 at 11 14 57 PM" src="https://github.com/user-attachments/assets/44e774b3-b6c7-458f-8690-f4c80cf4cb04" />
+
+# AI Usage
+
+I used ChatGPT during the debugging process to help explain unfamiliar sections of the codebase and to verify my understanding of several bugs.
+
+One use was tracing the listening streak logic. ChatGPT helped explain how Python's `weekday()` function works and why the condition only failed on Sundays. After that explanation, I verified the logic myself by reading the `update_listening_streak()` function and confirming that Sunday corresponds to `weekday() == 6`.
+
+I also used ChatGPT while investigating duplicate search results. It suggested looking for SQL joins that could duplicate rows. I followed that advice by reviewing `search_service.py` and confirmed that the query unnecessarily joined the `song_tags` table even though the search only filtered by title and artist.
+
+In another case, ChatGPT initially pointed out that a reported notification bug was probably not located in `playlist_service.py`. I verified this myself by examining the file and confirming that it contained only playlist retrieval logic and no rating or notification functionality. That helped me continue searching in the appropriate part of the codebase instead of assuming the first file contained the bug.
+
 
 ## 1. Codebase Architecture Map
 
@@ -269,12 +281,3 @@ Commits:
 <img width="573" height="339" alt="Screenshot 2026-07-07 at 11 05 31 PM" src="https://github.com/user-attachments/assets/df0b2f46-2cb9-4d1e-b858-09d7d7237b83" />
 
 
-# 4. AI Usage
-
-I used ChatGPT during the debugging process to help explain unfamiliar sections of the codebase and to verify my understanding of several bugs.
-
-One use was tracing the listening streak logic. ChatGPT helped explain how Python's `weekday()` function works and why the condition only failed on Sundays. After that explanation, I verified the logic myself by reading the `update_listening_streak()` function and confirming that Sunday corresponds to `weekday() == 6`.
-
-I also used ChatGPT while investigating duplicate search results. It suggested looking for SQL joins that could duplicate rows. I followed that advice by reviewing `search_service.py` and confirmed that the query unnecessarily joined the `song_tags` table even though the search only filtered by title and artist.
-
-In another case, ChatGPT initially pointed out that a reported notification bug was probably not located in `playlist_service.py`. I verified this myself by examining the file and confirming that it contained only playlist retrieval logic and no rating or notification functionality. That helped me continue searching in the appropriate part of the codebase instead of assuming the first file contained the bug.
