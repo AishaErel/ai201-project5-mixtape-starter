@@ -1,3 +1,4 @@
+<img width="573" height="339" alt="Screenshot 2026-07-07 at 11 05 31 PM" src="https://github.com/user-attachments/assets/28d8ca56-33a4-4b41-9173-65c82a0a3e93" />
 # Mixtape Bug Fix Report
 
 ## 1. Codebase Architecture Map
@@ -265,7 +266,8 @@ Commits:
 - `fix: joining Song to song_tags, if one song has 3 tags, the SQL result can contain that same song 3 times`
 - `fix: the playlist songs endpoint intentionally slices off the final song before returning results`
 
-**Screenshot:**
+<img width="573" height="339" alt="Screenshot 2026-07-07 at 11 05 31 PM" src="https://github.com/user-attachments/assets/df0b2f46-2cb9-4d1e-b858-09d7d7237b83" />
+
 
 # 4. AI Usage
 
