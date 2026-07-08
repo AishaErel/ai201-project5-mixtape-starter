@@ -10,8 +10,9 @@ from app import db
 from models import User, Song, ListeningEvent
 
 
-RECENT_THRESHOLD = timedelta(hours=24)
-
+# RECENT_THRESHOLD = timedelta(hours=24) # the bug is in here, it should have been just today instead of last 24 hours
+now = datetime.now(timezone.utc)
+cutoff = datetime(now.year, now.month, now.day, tzinfo=timezone.utc)
 
 def get_friends_listening_now(user_id: str) -> list[dict]:
     """
